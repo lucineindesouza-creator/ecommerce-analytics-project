@@ -1,0 +1,21 @@
+﻿id_produto,nome,categoria,marca,preco,estoque,ativo,data_cadastro
+1,iPhone 16,Smartphones,Apple,7259.67,127,True,2026-08-03
+2,Teclado KB216,Informática,Dell,437.32,161,True,2026-08-03
+3,IdeaPad 3,Informática,Lenovo,1426.57,37,True,2026-08-03
+4,Galaxy A56,Smartphones,Samsung,3126.91,195,True,2026-08-03
+5,Camiseta Dry Fit,Moda,Nike,1448.94,27,True,2026-08-03
+6,Tênis Ultraboost,Moda,Adidas,6118.9,38,True,2026-08-03
+7,iPhone 16,Smartphones,Apple,4994.19,46,True,2026-08-03
+8,Moto G96,Smartphones,Motorola,6129.42,17,True,2026-08-03
+9,Galaxy A56,Smartphones,Samsung,5130.94,43,True,2026-08-03
+10,Galaxy M36,Smartphones,Samsung,1122.93,44,True,2026-08-03
+11,DualSense,Games,Sony,2898.65,171,True,2026-08-03
+12,Jaqueta Essentials,Moda,Adidas,4102.06,42,True,2026-08-03
+13,iPhone 16,Smartphones,Apple,2988.35,97,True,2026-08-03
+14,Teclado KB216,Informática,Dell,2252.93,184,True,2026-08-03
+15,Monitor UltraSharp,Informática,Dell,89.74,184,True,2026-08-03
+16,Teclado KB216,Informática,Dell,2486.1,90,True,2026-08-03
+17,iPhone 16,Smartphones,Apple,4483.4,60,True,2026-08-03
+18,PlayStation 5,Games,Sony,2486.08,79,True,2026-08-03
+19,Tênis Ultraboost,Moda,Adidas,6916.73,104,True,2026-08-03
+20,Python para Data Science,Livros,Novatec,6217.05,121,True,2026-08-03

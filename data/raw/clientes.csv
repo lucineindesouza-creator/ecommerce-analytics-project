@@ -1,0 +1,11 @@
+﻿id_cliente,nome,idade,sexo,email,telefone,cidade,estado,data_cadastro
+1,Luana Andrade,68,Masculino,levimontenegro@example.org,+55 28 4579-8568,Porto do Sul,PR,2026-08-03
+2,Larissa Mendonça,35,Feminino,costamaria-eduarda@example.com,+55 11 3313-3539,Sales da Serra,RR,2026-08-03
+3,Sra. Luna Novais,29,Masculino,gustavo67@example.net,0500 598 7555,Nunes,AM,2026-08-03
+4,Igor Pereira,28,Masculino,carolina97@example.org,+55 65 3177-7496,Camargo,RR,2026-08-03
+5,José Farias,59,Feminino,vcamara@example.org,+55 54 9043-1742,Vargas,ES,2026-08-03
+6,Sr. Cauã Rios,70,Feminino,da-rochaalicia@example.net,+55 61 3109-6187,Porto,PA,2026-08-03
+7,Cecilia Moura,71,Feminino,fariasana@example.com,79 5427-4758,Abreu do Galho,SP,2026-08-03
+8,Vitor Gabriel Nogueira,67,Masculino,duartedanilo@example.net,+55 38 3373-2502,Sá de Minas,AP,2026-08-03
+9,Ana Clara Pereira,29,Masculino,luiza27@example.org,+55 24 4776-2814,Campos,PI,2026-08-03
+10,Srta. Clarice Correia,73,Feminino,da-luzjoao-vitor@example.net,+55 35 9036-8707,Câmara,SC,2026-08-03

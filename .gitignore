@@ -1,24 +1,61 @@
-# Virtual Environment
+# ==============================
+# Ambiente virtual Python
+# ==============================
 .venv/
+venv/
+env/
 
-# PyCharm
+# ==============================
+# PyCharm / IDE
+# ==============================
 .idea/
+.vscode/
 
+# ==============================
 # Python
+# ==============================
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
 
-# Jupyter
+# ==============================
+# Jupyter Notebook
+# ==============================
 .ipynb_checkpoints/
 
+# ==============================
 # Logs
+# ==============================
 *.log
 
-# Sistema
+# ==============================
+# Sistema operacional
+# ==============================
 .DS_Store
 Thumbs.db
 
-# Dados temporários
+# ==============================
+# Arquivos temporários
+# ==============================
 *.tmp
+*.temp
+
+# ==============================
+# Arquivos de teste/temporários
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Configurações locais
+# ==============================
+.env
+.env.*
+
+# ==============================
+# Gráficos gerados
+# ==============================
+*.png
+*.jpg
+*.jpeg
