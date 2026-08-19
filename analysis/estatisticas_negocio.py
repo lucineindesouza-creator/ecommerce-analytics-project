@@ -77,7 +77,7 @@ def criar_dataframe_analitico(df_vendas: pd.DataFrame,
 def faturamento_por_categoria(df_analitico: pd.DataFrame) -> pd.DataFrame:
     """ Calcula a faturamento total por categoria."""
     resultado = (df_analitico.groupby("categoria", as_index=False)["valor_total"].sum()
-                 .sort_values("valor_total", ascending=False))
+                 .sort_values("valor_total", ascending=False).reset_index(drop=True))
     return resultado
 
 def faturamento_por_marca(df_analitico: pd.DataFrame) -> pd.DataFrame:

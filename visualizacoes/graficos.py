@@ -20,3 +20,20 @@ def grafico_faturamento_mensal(df_faturamento_mes: pd.DataFrame) -> None:
     plt.xticks(rotation=45)
     plt.tight_layout()
     plt.show()
+
+# Cria um gráfico de barras para visualizar o total de vendas por categoria do produto
+def grafico_faturamento_por_categoria(
+    faturamento_categoria: pd.DataFrame) -> None:
+    """Exibe o faturamento total por categoria."""
+
+    plt.figure(figsize=(10, 6))
+    plt.bar(
+        faturamento_categoria["categoria"],
+        faturamento_categoria["valor_total"])
+
+    plt.title("Faturamento Por Categoria")
+    plt.xlabel("Categoria")
+    plt.ylabel("Faturamento Total (R$)")
+    plt.xticks(rotation=45)
+    plt.tight_layout()
+    plt.show()

@@ -1,6 +1,6 @@
 """ Script de execução da análise exploratória do projeto"""
 
-from visualizacoes.graficos import grafico_faturamento_mensal
+from visualizacoes.graficos import (grafico_faturamento_mensal, grafico_faturamento_por_categoria)
 from analysis.carregar_dados import CarregadorDados
 from analysis.analise_exploratoria import AnaliseExploratoria
 from analysis.estatisticas_negocio import (faturamento_total, quantidade_vendas, quantidade_produtos_vendidos, ticket_medio,
@@ -91,8 +91,7 @@ def main() -> None:
     print("\n" + "=" * 70)
     print("FATURAMENTO POR CATEGORIA")
     print("=" * 70)
-    df_categoria = faturamento_por_categoria(df_analitico)
-    print(df_categoria)
+    print(faturamento_por_categoria(df_analitico))
 
     print("\n" + "=" * 70)
     print("FATURAMENTO POR MARCA")
@@ -107,13 +106,6 @@ def main() -> None:
     print(df_estado)
 
     print("\n" + "=" * 70)
-    print("FATURAMENTO POR MÊS")
-    print("=" * 70)
-    df_faturamento_mes = faturamento_por_mes(df_analitico)
-    print(df_faturamento_mes)
-    grafico_faturamento_mensal(df_faturamento_mes)
-
-    print("\n" + "=" * 70)
     print("QUANTIDADE DE VENDAS POR MÊS")
     print("=" * 70)
     df_vendas_mes = vendas_por_mes(df_analitico)
@@ -124,6 +116,17 @@ def main() -> None:
     print("=" * 70)
     df_faturamento_dia = faturamento_por_dia(df_analitico)
     print(df_faturamento_dia)
+
+    print("\n" + "=" * 70)
+    print("FATURAMENTO POR MÊS")
+    print("=" * 70)
+    df_faturamento_mes = faturamento_por_mes(df_analitico)
+    print(df_faturamento_mes)
+    grafico_faturamento_mensal(df_faturamento_mes)
+
+    grafico_faturamento_por_categoria(df_analitico)
+
+
 
 
     """ ANÁLISE EXPLORATÓRIA """
