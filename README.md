@@ -55,6 +55,7 @@ ecommerce-analytics-project/
 │   ├── __init__.py
 │   ├── graficos.py
 │   └── Evolucao_do_faturamento_mensal.png
+|   └── Faturamento_por_categoria.png
 │
 ├── .gitignore                   # Arquivos ignorados pelo Git
 ├── main.py                      # Ponto de entrada da aplicação
