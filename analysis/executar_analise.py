@@ -1,12 +1,12 @@
 """ Script de execução da análise exploratória do projeto"""
 
-from visualizacoes.graficos import (grafico_faturamento_mensal, grafico_faturamento_por_categoria)
+from visualizacoes.graficos import (grafico_faturamento_mensal, grafico_faturamento_por_categoria, grafico_produtos_mais_vendidos)
 from analysis.carregar_dados import CarregadorDados
 from analysis.analise_exploratoria import AnaliseExploratoria
 from analysis.estatisticas_negocio import (faturamento_total, quantidade_vendas, quantidade_produtos_vendidos, ticket_medio,
                                            faturamento_por_produto, quantidade_por_produto, faturamento_por_cliente, faturamento_por_data,
                                            criar_dataframe_analitico, faturamento_por_categoria, faturamento_por_marca, faturamento_por_estado,
-                                           faturamento_por_mes, vendas_por_mes, faturamento_por_dia)
+                                           faturamento_por_mes, vendas_por_mes, faturamento_por_dia, produtos_mais_vendidos)
 
 
 # Constante para ativar(True) ou desativar(False) a impressão da análise exploratória no terminal.
@@ -93,6 +93,8 @@ def main() -> None:
     print("=" * 70)
     print(faturamento_por_categoria(df_analitico))
 
+    grafico_faturamento_por_categoria(df_analitico)
+
     print("\n" + "=" * 70)
     print("FATURAMENTO POR MARCA")
     print("=" * 70)
@@ -122,9 +124,16 @@ def main() -> None:
     print("=" * 70)
     df_faturamento_mes = faturamento_por_mes(df_analitico)
     print(df_faturamento_mes)
+
     grafico_faturamento_mensal(df_faturamento_mes)
 
-    grafico_faturamento_por_categoria(df_analitico)
+    produtos_vendidos = produtos_mais_vendidos(df_analitico)
+    print("\n" + "=" * 70)
+    print("PRODUTOS MAIS VENDIDOS")
+    print("=" * 70)
+    print(produtos_vendidos)
+
+    grafico_produtos_mais_vendidos(produtos_vendidos)
 
 
 

@@ -112,3 +112,10 @@ def faturamento_por_dia(df_analitico: pd.DataFrame) -> pd.DataFrame:
                  .sort_values("data_venda"))
     return resultado
 
+def produtos_mais_vendidos(df_analitico: pd.DataFrame) -> pd.DataFrame:
+    """Calcula a quantidade total de produtos mais vendidos."""
+
+    resultado = (df_analitico.groupby("nome_produto", as_index=False)["quantidade"].sum()
+                 .sort_values("quantidade", ascending=False).reset_index(drop=True))
+    return resultado
+

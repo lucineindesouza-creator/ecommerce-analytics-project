@@ -37,3 +37,16 @@ def grafico_faturamento_por_categoria(
     plt.xticks(rotation=45)
     plt.tight_layout()
     plt.show()
+
+# Cria um gráfico de barras para visualizar os produtos mais vendidos
+def grafico_produtos_mais_vendidos(produtos_vendidos: pd.DataFrame) -> None:
+    """Exibe os produtos com maior quantidade de vendas."""
+
+    plt.figure(figsize=(10, 6))
+    plt.bar(produtos_vendidos["nome_produto"], produtos_vendidos["quantidade"])
+    plt.title("Produtos Mais Vendidos")
+    plt.xlabel("Produto")
+    plt.ylabel("Quantidade Vendida")
+    plt.xticks(rotation=45)
+    plt.tight_layout()
+    plt.show()
