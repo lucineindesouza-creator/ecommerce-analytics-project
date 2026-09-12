@@ -6,6 +6,7 @@ matplotlib.use("TkAgg")
 
 import matplotlib.pyplot as plt
 import pandas as pd
+from pathlib import Path
 
 
 
@@ -40,7 +41,7 @@ def grafico_faturamento_por_categoria(
 
 # Cria um gráfico de barras para visualizar os produtos mais vendidos
 def grafico_produtos_mais_vendidos(produtos_vendidos: pd.DataFrame) -> None:
-    """Exibe os produtos com maior quantidade de vendas."""
+    """Exibe e salva o gráfico dos produtos mais vendidos."""
 
     plt.figure(figsize=(10, 6))
     plt.bar(produtos_vendidos["nome_produto"], produtos_vendidos["quantidade"])
@@ -49,4 +50,9 @@ def grafico_produtos_mais_vendidos(produtos_vendidos: pd.DataFrame) -> None:
     plt.ylabel("Quantidade Vendida")
     plt.xticks(rotation=45)
     plt.tight_layout()
+
+    caminho_projeto = Path(__file__).resolve().parent.parent
+    caminho_imagem = caminho_projeto / "visualizacoes" / "Produtos_mais_vendidos.png"
+
+    plt.savefig(caminho_imagem, dpi=300, bbox_inches="tight")
     plt.show()
